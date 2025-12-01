@@ -1,0 +1,1380 @@
+{
+  "age_index": 3,
+  "age": "Modern",
+  "turn": 30,
+  "resources": 468.1114527606327,
+  "science_points": 85.25455650196207,
+  "culture_points": 12.189398580054357,
+  "army_strength": 47.40253685414934,
+  "diplomatic_relations": {
+    "Neighbor_1_0": 8.827958103787713
+  },
+  "researched": [
+    "Agriculture",
+    "Mathematics",
+    "Engineering",
+    "Metal Working",
+    "Steam Power",
+    "Physics",
+    "Railroads",
+    "Computing",
+    "Nuclear Fission",
+    "Rocketry"
+  ],
+  "civ_policies": [
+    "Law Code",
+    "City Planning",
+    "Public Health",
+    "Mass Education",
+    "Welfare State",
+    "Digital Infrastructure"
+  ],
+  "history": [
+    {
+      "turn": 1,
+      "age": "Ancient",
+      "leader_alloc": {
+        "science": 37,
+        "culture": 22,
+        "military": 28,
+        "diplomacy": 13
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Agriculture"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Tribe Council"
+      },
+      "military": {
+        "action": "recruit",
+        "amount": 5
+      },
+      "diplomacy": {
+        "action": "establish_relations",
+        "count": 1
+      },
+      "resources": 45.64,
+      "science_points": 4.33,
+      "culture_points": 1.31,
+      "army_strength": 12.0,
+      "researched": [],
+      "civ_policies": [],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 2,
+      "age": "Ancient",
+      "leader_alloc": {
+        "science": 33,
+        "culture": 21,
+        "military": 29,
+        "diplomacy": 17
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Agriculture"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Tribe Council"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 56.13,
+      "science_points": 8.21,
+      "culture_points": 2.5,
+      "army_strength": 13.44,
+      "researched": [],
+      "civ_policies": [],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 3,
+      "age": "Classical",
+      "leader_alloc": {
+        "science": 35,
+        "culture": 17,
+        "military": 31,
+        "diplomacy": 17
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Agriculture"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Tribe Council"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 55.78,
+      "science_points": 7.13,
+      "culture_points": 3.63,
+      "army_strength": 14.84,
+      "researched": [
+        "Agriculture"
+      ],
+      "civ_policies": [],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 4,
+      "age": "Classical",
+      "leader_alloc": {
+        "science": 28,
+        "culture": 21,
+        "military": 38,
+        "diplomacy": 13
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Mathematics"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Law Code"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 56.71,
+      "science_points": 5.34,
+      "culture_points": 0.15,
+      "army_strength": 16.67,
+      "researched": [
+        "Agriculture",
+        "Mathematics"
+      ],
+      "civ_policies": [
+        "Law Code"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 5,
+      "age": "Classical",
+      "leader_alloc": {
+        "science": 29,
+        "culture": 23,
+        "military": 33,
+        "diplomacy": 15
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Engineering"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "City Planning"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 71.85,
+      "science_points": 9.46,
+      "culture_points": 1.85,
+      "army_strength": 18.23,
+      "researched": [
+        "Agriculture",
+        "Mathematics"
+      ],
+      "civ_policies": [
+        "Law Code"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 6,
+      "age": "Classical",
+      "leader_alloc": {
+        "science": 35,
+        "culture": 19,
+        "military": 34,
+        "diplomacy": 12
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Engineering"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "City Planning"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 87.37,
+      "science_points": 13.7,
+      "culture_points": 2.92,
+      "army_strength": 19.85,
+      "researched": [
+        "Agriculture",
+        "Mathematics"
+      ],
+      "civ_policies": [
+        "Law Code"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 7,
+      "age": "Classical",
+      "leader_alloc": {
+        "science": 34,
+        "culture": 19,
+        "military": 32,
+        "diplomacy": 15
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Engineering"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "City Planning"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 86.29,
+      "science_points": 11.58,
+      "culture_points": 4.42,
+      "army_strength": 21.51,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering"
+      ],
+      "civ_policies": [
+        "Law Code"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 8,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 28,
+        "culture": 23,
+        "military": 32,
+        "diplomacy": 17
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Metal Working"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "City Planning"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 87.67,
+      "science_points": 9.7,
+      "culture_points": 0.94,
+      "army_strength": 23.08,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 9,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 33,
+        "culture": 26,
+        "military": 27,
+        "diplomacy": 14
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Steam Power"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Public Health"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 107.43,
+      "science_points": 13.67,
+      "culture_points": 2.47,
+      "army_strength": 24.48,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 10,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 36,
+        "culture": 26,
+        "military": 26,
+        "diplomacy": 12
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Steam Power"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Public Health"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 128.06,
+      "science_points": 18.95,
+      "culture_points": 4.3,
+      "army_strength": 25.85,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 11,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 38,
+        "culture": 25,
+        "military": 25,
+        "diplomacy": 12
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Steam Power"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Public Health"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 148.06,
+      "science_points": 23.18,
+      "culture_points": 0.75,
+      "army_strength": 26.97,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 12,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 38,
+        "culture": 24,
+        "military": 25,
+        "diplomacy": 13
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Steam Power"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Mass Education"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 146.87,
+      "science_points": 22.62,
+      "culture_points": 2.51,
+      "army_strength": 28.16,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 13,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 34,
+        "culture": 22,
+        "military": 28,
+        "diplomacy": 16
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Physics"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Mass Education"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 148.33,
+      "science_points": 20.61,
+      "culture_points": 3.77,
+      "army_strength": 29.57,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 14,
+      "age": "Industrial",
+      "leader_alloc": {
+        "science": 35,
+        "culture": 29,
+        "military": 23,
+        "diplomacy": 13
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Railroads"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Mass Education"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 166.89,
+      "science_points": 26.01,
+      "culture_points": 0.87,
+      "army_strength": 30.64,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 15,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 32,
+        "culture": 25,
+        "military": 31,
+        "diplomacy": 12
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Railroads"
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 168.16,
+      "science_points": 24.86,
+      "culture_points": 2.66,
+      "army_strength": 32.2,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 16,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 39,
+        "culture": 19,
+        "military": 23,
+        "diplomacy": 19
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Computing"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Welfare State"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 171.1,
+      "science_points": 23.73,
+      "culture_points": 3.88,
+      "army_strength": 33.34,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 17,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 39,
+        "culture": 25,
+        "military": 19,
+        "diplomacy": 17
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Nuclear Fission"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Welfare State"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 169.91,
+      "science_points": 22.92,
+      "culture_points": 0.81,
+      "army_strength": 34.29,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 18,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 42,
+        "culture": 19,
+        "military": 20,
+        "diplomacy": 19
+      },
+      "scientist": {
+        "action": "research",
+        "target": "Rocketry"
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Digital Infrastructure"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 168.72,
+      "science_points": 22.52,
+      "culture_points": 1.94,
+      "army_strength": 35.32,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 19,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 38,
+        "culture": 24,
+        "military": 19,
+        "diplomacy": 19
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Digital Infrastructure"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 196.67,
+      "science_points": 27.96,
+      "culture_points": 3.45,
+      "army_strength": 36.26,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 20,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 40,
+        "culture": 18,
+        "military": 24,
+        "diplomacy": 18
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Digital Infrastructure"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 220.49,
+      "science_points": 32.76,
+      "culture_points": 4.59,
+      "army_strength": 37.48,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 21,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 42,
+        "culture": 15,
+        "military": 22,
+        "diplomacy": 21
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "adopt",
+        "policy": "Digital Infrastructure"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 246.22,
+      "science_points": 38.04,
+      "culture_points": 0.6,
+      "army_strength": 38.68,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 22,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 43,
+        "culture": 23,
+        "military": 18,
+        "diplomacy": 16
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 268.8,
+      "science_points": 43.34,
+      "culture_points": 2.18,
+      "army_strength": 39.55,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 23,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 41,
+        "culture": 24,
+        "military": 16,
+        "diplomacy": 19
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 292.37,
+      "science_points": 48.3,
+      "culture_points": 3.79,
+      "army_strength": 40.34,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 24,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 41,
+        "culture": 19,
+        "military": 20,
+        "diplomacy": 20
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 316.41,
+      "science_points": 53.58,
+      "culture_points": 4.8,
+      "army_strength": 41.32,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 25,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 40,
+        "culture": 20,
+        "military": 17,
+        "diplomacy": 23
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 340.72,
+      "science_points": 58.05,
+      "culture_points": 5.98,
+      "army_strength": 42.12,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 26,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 41,
+        "culture": 15,
+        "military": 23,
+        "diplomacy": 21
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 366.56,
+      "science_points": 62.94,
+      "culture_points": 6.97,
+      "army_strength": 43.3,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 27,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 42,
+        "culture": 18,
+        "military": 22,
+        "diplomacy": 18
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 390.03,
+      "science_points": 68.46,
+      "culture_points": 8.32,
+      "army_strength": 44.46,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 28,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 41,
+        "culture": 20,
+        "military": 18,
+        "diplomacy": 21
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 417.94,
+      "science_points": 74.09,
+      "culture_points": 9.47,
+      "army_strength": 45.44,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 29,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 38,
+        "culture": 22,
+        "military": 18,
+        "diplomacy": 22
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 445.26,
+      "science_points": 79.56,
+      "culture_points": 10.68,
+      "army_strength": 46.39,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    },
+    {
+      "turn": 30,
+      "age": "Modern",
+      "leader_alloc": {
+        "science": 39,
+        "culture": 19,
+        "military": 20,
+        "diplomacy": 22
+      },
+      "scientist": {
+        "action": "mini_research",
+        "target": null
+      },
+      "culture": {
+        "action": "maintain"
+      },
+      "military": {
+        "action": "train"
+      },
+      "diplomacy": {
+        "action": "maintain"
+      },
+      "resources": 468.11,
+      "science_points": 85.25,
+      "culture_points": 12.19,
+      "army_strength": 47.4,
+      "researched": [
+        "Agriculture",
+        "Mathematics",
+        "Engineering",
+        "Metal Working",
+        "Steam Power",
+        "Physics",
+        "Railroads",
+        "Computing",
+        "Nuclear Fission",
+        "Rocketry"
+      ],
+      "civ_policies": [
+        "Law Code",
+        "City Planning",
+        "Public Health",
+        "Mass Education",
+        "Welfare State",
+        "Digital Infrastructure"
+      ],
+      "diplomatic_relations": {
+        "Neighbor_1_0": 8.8
+      }
+    }
+  ],
+  "last_progress": 196.12451439515755
+}
